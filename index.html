@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooftop Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body">
+     <header>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="header_logo"><a href="index.html"><img src="logo.png" alt="Logo do Restaurante"></a></li>
+            <li><a href="pages.html">Pages</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+    </header>
+    <main>
+        <section id="banner_home">
+
+            <div class = "caixa_introducao">
+
+                <h1>Rooftop</h1>
+                <hr>
+                <p>A Fine Dinning Restaurant</p>
+                <img class="seta_animada" src="go-down.png">
+
+           </div>
+
+        </section>
+
+        <div class="pentagono_esquerdo">
+
+            <a href="menu.html">view menu</a>
+
+        </div>
+
+        <div class="pentagono_direito">
+
+            <a href="index.html">book a table</a>
+
+        </div>
+
+        <section id="secao_menu">
+
+                <div class="esquerda">
+
+                    <h1>
+                    Daily Food <br>
+                    Courses <br>
+                    with Drinks
+                    </h1>
+
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, <br> 
+                        sed do eiusmod tempor incididunt ut labore et dolore <br>
+                        magna aliqua. Ut enim ad minim veniam, quis nostrud <br> 
+                        exercitation ullamco laboris nisi ut aliquip ex ea commodo <br>
+                        consequat.
+                    </p>
+
+                    <a href="#banner_home" class="see_full_menu">See Full Menu</a>
+                    
+                </div>
+                <div class="direita">
+                    <div class="div_lista_appetizer">
+					    <h3>Appetizer</h3>
+					    <ul>
+							<li>
+								<p class="menu_item"><strong>Ham & Potato Sandwiches ........... <span>$25.00</span></strong></p>
+								<p>(French bread baguette, cooked ham, potato salad)</p>
+							</li>
+							<li>
+								<p class="menu_item"><strong>Ham & Potato Sandwiches ........... <span>$25.00</span></strong></p>
+								<p>(French bread baguette, cooked ham, potato salad)</p>
+							</li>
+						</ul>
+					</div>
+					<div class="div_lista_coures">
+						<h3>Main Courses</h3>                       
+						<ul>
+							<li>
+								<p class="menu_item"><strong>Ham & Potato Sandwiches ........... <span>$25.00</span></strong></p>
+								<p>(French bread baguette, cooked ham, potato salad)</p>
+							</li>
+							<li>
+								<p class="menu_item"><strong>Ham & Potato Sandwiches ........... <span>$25.00</span></strong></p>
+								<p>(French bread baguette, cooked ham, potato salad)</p>
+							</li>
+						</ul>
+					</div>
+					<div class="div_lista_drinks">
+						<h3>Drinks & Juices</h3>                        
+						<ul>
+							<li>
+								<p class="menu_item"><strong>Ham & Potato Sandwiches ........... <span>$25.00</span></strong></p>
+								<p>(French bread baguette, cooked ham, potato salad)</p>
+							</li>
+						    <li>
+							    <p class="menu_item"><strong>Ham & Potato Sandwiches ........... <span>$25.00</span></strong></p>
+							    <p>(French bread baguette, cooked ham, potato salad)</p>
+						    </li>
+						</ul>
+				    </div>
+                </div>
+    
+        </section>
+        <section class="fotos_pratos">
+            <!--Adicionar o lnr cross (pede ajuda no css)-->
+            <div class="img1">
+                <img class="Foto1" src="g1.jpg" alt="Imagem ilustrativa">
+            </div>
+            <div class="img2">
+                <img class="Foto2" src="g2.jpg" alt="Imagem ilustrativa">
+            </div>
+            <div class="img3">
+                <img class="Foto3" src="g3.jpg" alt="Imagem ilustrativa">
+            </div>
+            <div class="img4">
+                <img class="Foto4" src="g4.jpg" alt="Imagem ilustrativa">
+            </div>
+        </section>
+        <section id="formulário_reserva">
+            <div class="caixa_formularioReserva_titulo">
+            <form class="form">
+                    <div class="centralizar_formulário">
+                        <div class="event_name">
+                            <input type="text" id="event_name" name="event_name" placeholder="Event Name">
+                        </div>
+                        <div class="event_date">
+                            <input type="date" id="event_date" name="event_date" placeholder="Event Date">
+                        </div>
+                        <div class="event_time">
+                            <select name="event_time" id="event_time">
+                                <option value="" disabled selected><b>Meal Preferences</b></option>
+                                <option value="17:00">05pm</option>
+                                <option value="20:00">08pm</option>
+                                <option value="21:00">09pm</option>
+                            </select> 
+                        </div>
+                        <div class="number_guests">
+                            <select name="number_guests" id="number_guests">
+                                <option value="" disabled selected><b>Number of Guests</b></option>
+                                <option value="1">Number of guests 1</option>
+                                <option value="2">Number of guests 2</option>
+                                <option value="3">Number of guests 3</option>
+                            </select>
+                        </div>
+                        <div class="budget">
+                            <input type="number" id="budget" name="budget" placeholder="Budget">
+                        </div>
+                        <div class="contact_name">
+                            <input type="text" id="contact_name" name="contact_name" placeholder="Contact Name">
+                        </div>
+                        <div class="contact_email">
+                            <input type="email" id="contact_email" name="contact_email" placeholder="Contact Email">
+                        </div>
+                        <div class="phone_number">
+                            <input type="tel" id="phone_number" name="phone_number" placeholder="Phone Number">
+                        </div>
+                        <div class="post_message">
+                            <textarea name="post_message" id="post_message" placeholder="Post a message"></textarea>
+                        </div>
+                        <div class="btn_send_request">
+                            <button type="send_request">Send Request</button>
+                        </div>
+                    </div>
+            </form>
+
+                <div class="texto_formulario">
+                    <h1>
+                        book a <br>
+                        table or <br>
+                        rooms <br>
+                        for <br>
+                        private <br>
+                        dining
+                    </h1>
+                    <p> Lorem ipsum dolor sit amet, consectetur <br>
+                        adipisicing elit, sed do eiusmod tempor <br>
+                        incididunt ut labore et dolore magna aliqua. <br>
+                        Ut enim ad minim veniam, quis nostrud <br>
+                        exercitation ullamco laboris nisi ut aliquip <br>
+                        ex ea commodo consequat.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+</html>
